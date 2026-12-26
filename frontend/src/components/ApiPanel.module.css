@@ -1,0 +1,10 @@
+.backdrop { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.75); display: flex; align-items: center; justify-content: center; }
+.panel { width: 460px; max-height: 95vh; overflow: auto; display: flex; flex-direction: column; gap: 12px; padding: 22px; background: #0c0c0c; border: 1px solid #999; box-shadow: 0 0 40px rgba(255,255,255,.2); color: #eee; font-size: 13px; }
+.panel label { display: flex; flex-direction: column; gap: 4px; }
+.panel input, .panel select { background: #000; color: #fff; border: 1px solid #555; padding: 7px 9px; font: inherit; }
+.panel .check { flex-direction: row; align-items: center; gap: 8px; }
+.panel p { color: #aaa; font-size: 12px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; }
+.row button { border: 1px solid #777; padding: 6px 12px; color: #eee; }
+.row button:hover:not(:disabled) { background: #eee; color: #000; }
+.panel output { font-size: 12px; white-space: pre-wrap; word-break: break-word; }
